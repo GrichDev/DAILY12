@@ -176,3 +176,120 @@ main {
         grid-template-columns: 1fr;
     }
 }
+
+/* Informacje o wydaniu i dane testowe */
+.report-info {
+    max-width: 1200px;
+    margin: 30px auto 0;
+    padding: 0 20px;
+}
+
+.test-banner {
+    padding: 12px 16px;
+    color: var(--text);
+    background-color: var(--card);
+    border: 1px dashed var(--accent);
+    border-radius: 12px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.test-banner[hidden] {
+    display: none;
+}
+
+.report-dates {
+    margin: 16px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+}
+
+.report-status {
+    margin: 16px 0 0;
+    padding: 12px 16px;
+    color: var(--text);
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 12px;
+}
+
+.report-dates[hidden],
+.report-status[hidden] {
+    display: none;
+}
+
+/* Karty: kategoria obok numeru, równe karty po zwinięciu */
+.news-category {
+    color: var(--muted);
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.news-category::before {
+    content: "·";
+    margin: 0 8px;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+}
+
+article h3,
+article p {
+    overflow-wrap: anywhere;
+}
+
+/* Rozwijana analiza */
+.news-details {
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+}
+
+.news-details summary {
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.news-details summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.news-details h4 {
+    margin: 16px 0 4px;
+    color: var(--heading);
+    font-size: 14px;
+}
+
+.news-details p,
+.news-details ul {
+    margin: 0;
+    color: var(--card-text);
+    font-size: 14px;
+}
+
+.news-details ul {
+    padding-left: 20px;
+}
+
+/* Desktop: karty o tym samym numerze mają wspólny rząd, więc są równe po zwinięciu */
+@media (min-width: 769px) {
+    main > section {
+        display: grid;
+        grid-row: span 7;
+        grid-template-rows: subgrid;
+        row-gap: 0;
+    }
+
+    main > section > div {
+        display: contents;
+    }
+}

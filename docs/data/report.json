@@ -1,0 +1,178 @@
+{
+    "edition_date": "2026-12-17",
+    "event_date": "2026-12-16",
+    "publication_time": "08:00",
+    "test_mode": true,
+    "world": [
+        {
+            "id": 1,
+            "category": "Technologia",
+            "title": "Przykładowy rozwój sztucznej inteligencji",
+            "summary": "Firmy technologiczne zapowiadają nowe inwestycje w rozwój sztucznej inteligencji.",
+            "importance": "Rozwój AI może wpływać na rynek pracy i gospodarkę.",
+            "comparison": "Źródło A skupia się na technologii, a źródło B na skutkach gospodarczych.",
+            "agreements": "Oba źródła informują o planowanych inwestycjach.",
+            "differences": "Nie podano dokładnej wartości inwestycji.",
+            "sources": [
+                { "name": "Źródło testowe A", "url": null },
+                { "name": "Źródło testowe B", "url": null }
+            ]
+        },
+        {
+            "id": 2,
+            "category": "Klimat",
+            "title": "Przykładowy szczyt klimatyczny",
+            "summary": "Przedstawiciele państw spotkali się, aby omówić wspólne cele ograniczania emisji.",
+            "importance": "Ustalenia mogą wpłynąć na politykę energetyczną wielu krajów.",
+            "comparison": "Źródło A podkreśla zapisy porozumienia, a źródło B krytykuje brak mechanizmów kontroli.",
+            "agreements": "Oba źródła potwierdzają, że rozmowy zakończyły się wspólnym komunikatem.",
+            "differences": "Źródła inaczej oceniają, czy zobowiązania są wiążące.",
+            "sources": [
+                { "name": "Źródło testowe C", "url": null },
+                { "name": "Źródło testowe D", "url": null }
+            ]
+        },
+        {
+            "id": 3,
+            "category": "Gospodarka",
+            "title": "Przykładowa decyzja banku centralnego",
+            "summary": "Bank centralny jednego z państw utrzymał stopy procentowe bez zmian.",
+            "importance": "Decyzje o stopach wpływają na ceny kredytów i oszczędności.",
+            "comparison": "Źródło A skupia się na komunikacie banku, a źródło B na reakcji rynków.",
+            "agreements": "Oba źródła zgadzają się, że decyzja była zgodna z oczekiwaniami.",
+            "differences": "Źródła podają różne prognozy dotyczące kolejnych miesięcy.",
+            "sources": [
+                { "name": "Źródło testowe E", "url": null },
+                { "name": "Źródło testowe F", "url": null }
+            ]
+        },
+        {
+            "id": 4,
+            "category": "Zdrowie",
+            "title": "Przykładowe wyniki badań nad nowym lekiem",
+            "summary": "Zespół naukowców opublikował wstępne wyniki badań nad nową terapią.",
+            "importance": "Skuteczna terapia mogłaby poprawić leczenie wielu pacjentów.",
+            "comparison": "Źródło A opisuje wyniki badania, a źródło B przytacza opinie niezależnych ekspertów.",
+            "agreements": "Oba źródła podkreślają, że badania są na wczesnym etapie.",
+            "differences": "Nie wiadomo, ilu pacjentów objęto badaniem.",
+            "sources": [
+                { "name": "Źródło testowe G", "url": null },
+                { "name": "Źródło testowe H", "url": null }
+            ]
+        },
+        {
+            "id": 5,
+            "category": "Nauka",
+            "title": "Przykładowa misja badawcza w kosmosie",
+            "summary": "Agencja kosmiczna zapowiedziała termin kolejnej misji badawczej.",
+            "importance": "Misje badawcze rozwijają wiedzę o kosmosie i nowe technologie.",
+            "comparison": "Źródło A omawia cele misji, a źródło B jej budżet i harmonogram.",
+            "agreements": "Oba źródła podają, że start zaplanowano w przyszłym roku.",
+            "differences": "Źródła różnie szacują całkowity koszt przedsięwzięcia.",
+            "sources": [
+                { "name": "Źródło testowe I", "url": null },
+                { "name": "Źródło testowe J", "url": null }
+            ]
+        },
+        {
+            "id": 6,
+            "category": "Polityka",
+            "title": "Przykładowe rozmowy dyplomatyczne",
+            "summary": "Przywódcy dwóch państw rozpoczęli rozmowy o współpracy handlowej.",
+            "importance": "Porozumienie handlowe może zmienić ceny i dostępność towarów.",
+            "comparison": "Źródło A relacjonuje przebieg spotkania, a źródło B analizuje możliwe skutki umowy.",
+            "agreements": "Oba źródła potwierdzają, że rozmowy będą kontynuowane.",
+            "differences": "Nie ustalono, kiedy zapadną decyzje.",
+            "sources": [
+                { "name": "Źródło testowe K", "url": null },
+                { "name": "Źródło testowe L", "url": null }
+            ]
+        }
+    ],
+    "poland": [
+        {
+            "id": 1,
+            "category": "Gospodarka",
+            "title": "Przykładowe inwestycje w Polsce",
+            "summary": "Zapowiedziano przykładowy program rozwoju infrastruktury transportowej.",
+            "importance": "Inwestycje mogą poprawić dostępność transportu.",
+            "comparison": "Źródło A opisuje koszty, a źródło B przedstawia korzyści dla mieszkańców.",
+            "agreements": "Oba źródła informują o planowanym programie.",
+            "differences": "Nie ustalono dokładnego terminu zakończenia inwestycji.",
+            "sources": [
+                { "name": "Źródło testowe A", "url": null },
+                { "name": "Źródło testowe B", "url": null }
+            ]
+        },
+        {
+            "id": 2,
+            "category": "Edukacja",
+            "title": "Przykładowe zmiany w szkolnictwie",
+            "summary": "Ministerstwo przedstawiło projekt zmian w programie nauczania w szkołach.",
+            "importance": "Zmiany mogą dotyczyć uczniów, nauczycieli i rodziców.",
+            "comparison": "Źródło A opisuje założenia projektu, a źródło B cytuje opinie nauczycieli.",
+            "agreements": "Oba źródła informują, że projekt trafi do konsultacji.",
+            "differences": "Źródła podają różne daty wejścia zmian w życie.",
+            "sources": [
+                { "name": "Źródło testowe C", "url": null },
+                { "name": "Źródło testowe D", "url": null }
+            ]
+        },
+        {
+            "id": 3,
+            "category": "Zdrowie",
+            "title": "Przykładowe zmiany w opiece zdrowotnej",
+            "summary": "Zapowiedziano skrócenie czasu oczekiwania na wybrane badania diagnostyczne.",
+            "importance": "Krótsze kolejki mogą poprawić dostęp pacjentów do diagnostyki.",
+            "comparison": "Źródło A skupia się na założeniach programu, a źródło B na jego finansowaniu.",
+            "agreements": "Oba źródła potwierdzają, że program ma objąć kilka rodzajów badań.",
+            "differences": "Nie wiadomo, skąd zostaną pokryte dodatkowe koszty.",
+            "sources": [
+                { "name": "Źródło testowe E", "url": null },
+                { "name": "Źródło testowe F", "url": null }
+            ]
+        },
+        {
+            "id": 4,
+            "category": "Energetyka",
+            "title": "Przykładowy projekt farmy wiatrowej",
+            "summary": "Zaprezentowano plan budowy nowej farmy wiatrowej na północy kraju.",
+            "importance": "Nowe źródła energii wpływają na rachunki i bezpieczeństwo dostaw.",
+            "comparison": "Źródło A omawia plan inwestycji, a źródło B opinie mieszkańców okolicy.",
+            "agreements": "Oba źródła informują, że inwestycja jest na etapie planowania.",
+            "differences": "Źródła podają różną moc planowanej farmy.",
+            "sources": [
+                { "name": "Źródło testowe G", "url": null },
+                { "name": "Źródło testowe H", "url": null }
+            ]
+        },
+        {
+            "id": 5,
+            "category": "Sport",
+            "title": "Przykładowy sukces polskiej drużyny",
+            "summary": "Polska drużyna awansowała do kolejnej rundy międzynarodowych rozgrywek.",
+            "importance": "Awans zwiększa szanse na dalsze sukcesy i zainteresowanie dyscypliną.",
+            "comparison": "Źródło A relacjonuje przebieg meczu, a źródło B analizuje formę zespołu.",
+            "agreements": "Oba źródła zgadzają się co do wyniku spotkania.",
+            "differences": "Źródła inaczej oceniają, jakie szanse drużyna ma w kolejnej rundzie.",
+            "sources": [
+                { "name": "Źródło testowe I", "url": null },
+                { "name": "Źródło testowe J", "url": null }
+            ]
+        },
+        {
+            "id": 6,
+            "category": "Społeczeństwo",
+            "title": "Przykładowa inicjatywa lokalna",
+            "summary": "Mieszkańcy jednego z miast zebrali środki na modernizację miejskiego parku.",
+            "importance": "Takie inicjatywy pokazują, jak mieszkańcy wpływają na swoje otoczenie.",
+            "comparison": "Źródło A opisuje przebieg zbiórki, a źródło B plany zagospodarowania parku.",
+            "agreements": "Oba źródła potwierdzają, że zbiórka zakończyła się powodzeniem.",
+            "differences": "Nie podano ostatecznej kwoty zebranych środków.",
+            "sources": [
+                { "name": "Źródło testowe K", "url": null },
+                { "name": "Źródło testowe L", "url": null }
+            ]
+        }
+    ]
+}
