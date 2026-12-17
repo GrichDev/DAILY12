@@ -5,11 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DAILY12</title>
     <link rel="stylesheet" href="style.css">
+    <script>
+        // Ustawia zapisany motyw przed wyświetleniem strony, żeby nie było mignięcia
+        try {
+            if (localStorage.getItem("theme") === "light") {
+                document.documentElement.dataset.theme = "light";
+            }
+        } catch (e) {}
+    </script>
     <script src="app.js" defer></script>
 </head>
 <body>
 
     <header>
+        <button type="button" id="theme-toggle" class="theme-toggle">
+            <span class="theme-toggle-icon" aria-hidden="true">☀️</span>
+            <span class="theme-toggle-label">Tryb dzienny</span>
+        </button>
         <h1>DAILY<span>12</span></h1>
         <p>Zacznij dzień od wiedzy, nie od szumu informacyjnego.</p>
         <p>Codziennie o 08:00</p>
